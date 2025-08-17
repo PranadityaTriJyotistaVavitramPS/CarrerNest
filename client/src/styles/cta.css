@@ -1,0 +1,152 @@
+/* CTA Section Styles */
+.cta-section {
+  padding: 80px 0;
+  background: linear-gradient(to right, #003548, #059669);
+  margin: 0px;
+}
+
+.cta-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+@media (min-width: 640px) {
+  .cta-container {
+    padding: 0px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .cta-container {
+    padding: 0 32px;
+  }
+}
+
+.cta-content {
+  text-align: center;
+  color: white;
+}
+
+.cta-title {
+  font-size: 1.875rem;
+  font-weight: bold;
+  margin-bottom: 24px;
+  color: white;
+}
+
+@media (min-width: 768px) {
+  .cta-title {
+    font-size: 2.25rem;
+  }
+}
+
+.cta-description {
+  font-size: 1.25rem;
+  margin-bottom: 40px;
+  max-width: 672px; /* max-w-2xl */
+  margin-left: auto;
+  margin-right: auto;
+  opacity: 0.9;
+  line-height: 1.6;
+}
+
+.cta-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  justify-content: center;
+  align-items: center;
+}
+
+@media (min-width: 640px) {
+  .cta-buttons {
+    flex-direction: row;
+  }
+}
+
+.button-link {
+  text-decoration: none;
+  width: 100%;
+  max-width: 300px;
+}
+
+@media (min-width: 640px) {
+  .button-link {
+    width: auto;
+    max-width: none;
+  }
+}
+
+.btn {
+  border: none;
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  transition: all 0.2s ease;
+  min-height: 48px;
+}
+
+.btn-primary {
+  background-color: white; 
+  color: #0d9488; 
+}
+
+.btn-primary:hover {
+  background-color: #f0f9f9;
+}
+
+.btn-primary:hover .arrow-icon {
+  transform: translateX(4px);
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: white;
+  border: 2px solid white;
+}
+
+.btn-outline:hover {
+  background-color: white;
+  color: #0d9488; 
+}
+
+.btn-icon-left {
+  width: 20px;
+  height: 20px;
+  margin-right: 8px;
+}
+
+.arrow-icon {
+  width: 20px;
+  height: 20px;
+  margin-left: 8px;
+  transition: transform 0.2s ease;
+}
+
+
+@media (max-width: 639px) {
+  .cta-section {
+    padding: 60px 0;
+  }
+  
+  .cta-title {
+    font-size: 1.75rem;
+  }
+  
+  .cta-description {
+    font-size: 1.125rem;
+    margin-bottom: 32px;
+  }
+  
+  .cta-buttons {
+    gap: 16px;
+  }
+}

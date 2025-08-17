@@ -1,0 +1,115 @@
+/* Footer Styles */
+.footer-root {
+  background-color: #374151;
+  color: #ffffff;
+  padding: 48px 0;
+}
+
+.footer-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.footer-grid {
+  display: grid;
+  gap: 48px;
+}
+
+@media (min-width: 768px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+}
+
+.footer-company-info {
+  grid-column: span 2;
+}
+
+.footer-logo {
+  height: 48px;
+  width: auto;
+  margin-bottom: 16px;
+  filter: brightness(0) invert(1);
+}
+
+.footer-company-description {
+  color: #d1d5db;
+  margin-bottom: 16px;
+}
+
+.footer-social-links {
+  display: flex;
+  gap: 16px;
+}
+
+.footer-social-icon {
+  color: #d1d5db;
+  transition: color 0.3s ease;
+}
+
+.footer-social-icon:hover {
+  color: #059669;
+}
+
+.footer-quick-links {
+  font-size: 1.125rem;
+}
+
+.footer-quick-links-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.footer-quick-links-list {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-quick-link {
+  color: #d1d5db;
+  transition: color 0.3s ease;
+  text-decoration: none;
+}
+
+.footer-quick-link:hover {
+  color: #059669;
+}
+
+.footer-contact-info-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.footer-contact-info-list {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-contact-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.footer-contact-icon {
+  color: #059669;
+}
+
+.footer-contact-text {
+  color: #d1d5db;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(209, 213, 219, 0.2);
+  margin-top: 32px;
+  padding-top: 32px;
+  text-align: center;
+}
+
+.footer-text {
+  color: #d1d5db;
+}

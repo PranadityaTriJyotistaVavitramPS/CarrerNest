@@ -1,0 +1,254 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #f9fafb; 
+  color: #2c3e50; 
+}
+
+.event-page {
+  min-height: 100vh;
+  background-color: #f9fafb;
+}
+
+.event-header {
+  padding: 4rem 1rem;
+  background: linear-gradient(to right, #003345, #059669); /* brand-teal to brand-green */
+  color: white;
+  text-align: center;
+}
+
+.event-header h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.event-header p {
+  max-width: 700px;
+  margin: 0 auto;
+  font-size: 1.125rem;
+}
+
+.event-filter{
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  padding-top: 30px;
+  padding-bottom: 30px;
+  margin-left: 130px;
+}
+
+.filter-section {
+  padding: 2rem 1rem;
+  border-bottom: 1px solid #e5e7eb;
+  background-color: #f3f4f6; 
+}
+
+.filter-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.filter-label {
+  color: black;
+  font-weight: 700;
+  font-size: larger;
+}
+
+.filter-button {
+  padding: 0.8rem 1.5rem;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  cursor: pointer;
+  border: 1px solid #059669;
+  color: #059669;
+  background-color: transparent;
+  transition: all 0.2s ease;
+}
+
+.filter-button.active,
+.filter-button:hover {
+  background-color: #059669;
+  color: white;
+}
+
+.events-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 4rem 1rem;
+}
+
+@media (min-width: 768px) {
+  .events-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .events-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.event-card {
+  background-color: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.event-card:hover {
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.1);
+}
+
+.event-badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.bg-jobfair { background-color: #059669; color: white; }
+.bg-workshop { background-color: #003548; color: white; }
+.bg-networking { background-color: #9333ea; color: white; }
+.bg-panel { background-color: #f97316; color: white; }
+.bg-seminar { background-color: #3b82f6; color: white; }
+
+.premium-badge {
+  border: 1px solid #facc15;
+  color: #ca8a04;
+  background-color: #fefce8;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  padding: 0.25rem 0.75rem;
+  display: inline-block;
+}
+
+.event-card-head-info{
+  display: flex;
+  justify-content: space-between;
+}
+
+.event-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-top: 0.5rem;
+  margin-bottom: 0.25rem;
+  color: white;
+}
+
+.event-description {
+  font-size: 0.9rem;
+  color: #4b5563;
+  margin-bottom: 1rem;
+}
+
+.event-info {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.875rem;
+  color: #374151;
+  margin-bottom: 0.5rem;
+  margin-top: 1rem;
+}
+
+.event-info svg {
+  margin-right: 0.5rem;
+  color: #059669;
+  flex-shrink: 0;
+}
+
+.event-info-date{
+  display: flex;
+  align-items: center;
+  font-weight: 900;
+  margin-bottom: 0.5rem;
+}
+
+.event-info-info{
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.event-companies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+
+.event-company {
+  font-size: 0.75rem;
+  padding: 0.25rem 0.5rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+}
+
+.register-button {
+  margin-top: 1rem;
+  width: 100%;
+  padding: 0.75rem;
+  font-weight: 600;
+  font-size: 0.875rem;
+  background-color: #059669;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.register-button:hover {
+  background-color: #047857;
+}
+
+.register-button:disabled {
+  background-color: #d1d5db;
+  cursor: not-allowed;
+}
+
+
+.empty-message {
+  text-align: center;
+  padding: 4rem 1rem;
+}
+
+.empty-message h3 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: #0d9488;
+}
+
+.empty-message p {
+  color: #4b5563;
+}
+
+.company-list{
+  display: flex;
+  gap: 0.35rem;
+  flex-wrap: wrap;
+}
+
+.company-badge{
+  align-items: center;
+  justify-content: center;
+  border: solid 1px;
+  border-radius: 9999px;
+  padding-left: 0.2rem;
+  padding-right: 0.2rem;
+  white-space: nowrap;
+  word-break: keep-all;
+  overflow-wrap: normal;
+}
